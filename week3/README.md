@@ -71,3 +71,5 @@ Python 3.13, `google-genai` (`gemini-3.5-flash-lite`), `python-dotenv`, `sentenc
 
 5. **Automated 15-Question Evaluation (`evaluate.py`):**
    Imports `answer_question` from `qa_rag.py`, loops over 12 in-scope DSA questions and 3 out-of-scope questions with a 2-second delay for rate-limit safety, and logs full responses, scores, and guardrail flags to `week3/eval_results.json`.
+
+   
